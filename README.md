@@ -1,40 +1,35 @@
-# Machine Learning Mini Project Portfolio
+# Machine Learning Mini Project Portfolio - All 15 Projects
 
-**GitHub repository:** https://github.com/balazii/ai-ml-mini-project-portfolio
+This repository contains a Jupyter notebook and structured report implementing all 15 beginner project options from the Training Central assignment: five regression, five classification, and five clustering projects.
 
-This repository contains one beginner-level project from each category in the Training Central assignment:
+The assignment checklist says one project per category can be sufficient if the task requires all three machine learning types. This portfolio includes all listed options as requested.
 
-| Category | Project | Dataset |
-| --- | --- | --- |
-| Regression | California House Price Prediction | scikit-learn California Housing |
-| Classification | Iris Flower Classification | UCI Iris |
-| Clustering | Wheat Seeds Clustering | UCI Seeds |
+## Projects
 
-The notebook covers dataset understanding, cleaning, EDA, visualisation, model implementation, evaluation, comparison, and conclusions. It compares three regressors, four classifiers, and three clustering approaches. For clustering, variety labels are withheld during fitting and used only in post-hoc comparison.
+- Regression: California Housing, Student Performance, Medical Insurance Costs, Used Car Prices, Bike Rental Demand.
+- Classification: Iris, Heart Disease, Spam Detection, Bank Marketing, Wine Quality.
+- Clustering: Mall Customers, Wholesale Customers, Online Retail RFM, Student Profiles, Wheat Seeds.
+
+## Files
+
+- `ML_Mini_Project_Portfolio.ipynb`: all fifteen end-to-end analyses, preprocessing, plots, three algorithms per task, and score comparisons.
+- `Project_Report.md`: structured report covering datasets, preprocessing, analysis, models, results, and conclusions.
+- `requirements.txt`: Python dependencies.
+- `.gitignore`: ignores notebook checkpoints and Python cache files.
 
 ## Run
 
-```bash
-python -m venv .venv
-# Windows PowerShell: .venv\Scripts\Activate.ps1
-# macOS/Linux: source .venv/bin/activate
-python -m pip install -r requirements.txt
-jupyter notebook ML_Mini_Project_Portfolio.ipynb
-```
+1. Use Python 3.10 or later.
+2. Install dependencies: `python -m pip install -r requirements.txt`
+3. Open `ML_Mini_Project_Portfolio.ipynb` in Jupyter.
+4. Run all cells from top to bottom. Public dataset downloads require an internet connection.
 
-Run all notebook cells from top to bottom. First execution downloads datasets from their listed sources. Save the executed notebook so its comparison tables and visualisations are included in the submission.
+The notebook prints actual model scores when it runs. It does not contain fabricated output tables.
 
-## Data sources
+## Data and metric notes
 
-- California Housing: https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html
-- Iris: https://archive.ics.uci.edu/dataset/53/iris
-- Seeds: https://archive.ics.uci.edu/dataset/236/seeds
-
-## Deliverables
-
-- `ML_Mini_Project_Portfolio.ipynb` â€” complete implementation and calculated outputs after execution.
-- `Project_Report.md` â€” structured project report aligned with the assignment.
-- `requirements.txt` â€” Python dependencies.
-
-Metrics are intentionally computed from the real datasets when the notebook runs; no unexecuted or estimated scores are presented as experimental results.
-
+- Dataset links are shown beside every project in the notebook.
+- Preprocessing is fitted inside supervised pipelines after the train/test split.
+- The bank campaign model omits post-contact call duration.
+- The bike model omits row IDs, date text, and component counts that sum to the target.
+- Clustering labels are held out from fitting and used only for post-hoc ARI comparisons.
